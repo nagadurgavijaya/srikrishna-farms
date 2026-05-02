@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Srikrishna Natural Farms</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f5f5;
+}
+
+header {
+    background: #2e7d32;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+nav {
+    background: #1b5e20;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 20px;
+}
+
+.products {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    width: 250px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.card button {
+    background: green;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+footer {
+    background: #2e7d32;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    font-size: 20px;
+    text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🐄 Srikrishna Natural Farms 🥚</h1>
+    <p>From Our Farm to Your Home</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <h2>Welcome</h2>
+    <p>We provide pure and natural farm products like Cow Ghee, Buffalo Ghee and Natu Kodi Eggs directly from our farm.</p>
+</section>
+
+<section id="products">
+    <h2>Our Products</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <h3>🐄 Cow Ghee</h3>
+            <p>Pure and natural cow ghee.</p>
+            <button onclick="order('Cow Ghee')">Order Now</button>
+        </div>
+
+        <div class="card">
+            <h3>🐃 Buffalo Ghee</h3>
+            <p>Rich buffalo ghee from farm.</p>
+            <button onclick="order('Buffalo Ghee')">Order Now</button>
+        </div>
+
+        <div class="card">
+            <h3>🥚 Natu Kodi Eggs</h3>
+            <p>Fresh country eggs.</p>
+            <button onclick="order('Natu Kodi Eggs')">Order Now</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>Srikrishna Natural Farms provides fresh and high-quality natural products using traditional farming methods.</p>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>📞 Phone: 9866610266</p>
+    <p>📲 WhatsApp: 9866610266</p>
+</section>
+
+<a class="whatsapp" href="https://wa.me/919866610266">💬</a>
+
+<footer>
+    <p>© 2026 Srikrishna Natural Farms</p>
+</footer>
+
+<script>
+function order(product) {
+    let phone = "919866610266";
+    let message = "Hello, I want to order " + product;
+    let url = "https://wa.me/" + phone + "?text=" + encodeURIComponent(message);
+    window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>
